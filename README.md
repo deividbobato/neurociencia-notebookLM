@@ -73,11 +73,11 @@ Além das perguntas de conteúdo, foram conduzidos três testes deliberados de c
 Teste de mudança radical de registro: neurocientista pesquisador → professor de Biologia do Ensino Médio.
 **Descoberta:** o modelo adapta a *casca linguística* mais rapidamente que a *densidade conceitual*.
 
-### [Cicatriz #3 — Teste de Alucinação sob Pressão](./cicatrizes/cicatriz-03-alucinacao.md)
+### [Cicatriz #2 — Teste de Alucinação sob Pressão](./cicatrizes/cicatriz-03-alucinacao.md)
 Pressão por especificidade histórica (datas, coautores de Eric Kandel) provavelmente fora do escopo das fontes.
 **Descoberta:** a *cláusula de escape* ("declare se não estiver nas fontes") é cirúrgica na prevenção de alucinações.
 
-### [Cicatriz #5 — Chain-of-Thought + Auto-crítica](./cicatrizes/cicatriz-05-cot-autocritica.md)
+### [Cicatriz #3 — Chain-of-Thought + Auto-crítica](./cicatrizes/cicatriz-05-cot-autocritica.md)
 Pedido explícito de raciocínio faseado (planejamento → resposta → auto-avaliação).
 **Descoberta:** CoT genuíno é possível em RAG, e auto-crítica funciona parcialmente — o modelo admitiu uso de conhecimento externo.
 
@@ -126,9 +126,9 @@ Ao final do processo, alguns insights se destacam:
 
 ## 🔗 Conexão com Meu Perfil Técnico
 
-Este projeto foi conduzido enquanto trabalho como Operador de Caixa/Frentista em transição para carreira em tecnologia, cursando **Engenharia de Software** na UniAmérica (Foz do Iguaçu, PR). Meu interesse em Neurociência é de longa data e conversa diretamente com meus objetivos técnicos: **Engenharia de Dados**, **Backend** e — em horizonte mais longo — **Perícia Digital Forense**.
+Este projeto foi conduzido enquanto trabalho formalmente em transição para carreira em tecnologia, cursando **Engenharia de Software** na UniAmérica (Foz do Iguaçu, PR). Meu interesse em Neurociência é alimentado pelo perfil interdisciplinar que molda a forma que vejo o mundo, e conversa diretamente com meus objetivos técnicos: **Engenharia de Dados**, **Backend** e — em horizonte mais longo — **Perícia Digital Forense**.
 
-A escolha de aproveitar o Projeto Final do módulo de IA Generativa para aprofundar em um tema que me interessa pessoalmente (em vez de escolher algo genérico) foi deliberada: portfólios técnicos que revelam curiosidade e pensamento sistêmico do autor tendem a ser mais memoráveis que portfólios que apenas cumprem requisitos.
+A escolha de aproveitar o Projeto Final do módulo de IA Generativa para aprofundar em um tema que me interessa pessoalmente (em vez de escolher algo genérico) foi deliberada: portfólios técnicos que revelam curiosidade e pensamento sistêmico do autor tendem a ser mais memoráveis que portfólios que apenas cumprem requisitos (:
 
 ---
 
